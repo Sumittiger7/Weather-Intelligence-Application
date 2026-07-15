@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "A weather dashboard featuring open-meteo integration, interactive trends, geocoding city search, and contextual recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
